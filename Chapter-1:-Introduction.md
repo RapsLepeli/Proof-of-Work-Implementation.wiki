@@ -1,4 +1,4 @@
-# Chapter 1: Introduction {#intro}
+# Chapter 1: Introduction
 
 Chapter 1: Introduction discusses the Problem statement, Scope of the Project, Limitations of the project and the document overview.
 
@@ -63,7 +63,7 @@ The system will run independently and not integrate with existing blockchain sys
 
 ## 1.5	Document Overview
 
-### [Chapter 1: Introduction](#intro)
+### Chapter 1: Introduction
 
 The introductory chapter provided an overview of the system, highlighting the problems prevalent in the current environment and the limitations of the solutions. The chapter also provided a brief description of the system. It also looked at the scope of the project's limitations and included a document overview.
 
@@ -82,4 +82,4 @@ Chapter 6: Source Code and Implementation
 The final chapter, chapter 6, will provide the code snippets of the system's most exciting and complex parts and the source code. The chapter will also explain the complexities of the code snippets. 
 
 ## 1.6 Summary
-Chapter 1: Introduction discusses the Problem statement, Scope of the Project, Limitations of the project and the document overview. Chapter 2: Literature review focuses on a comparative discussion of the existing systems and available technology, defines the terminology for the project, gives a sufficient background for the project and gives a solid foundation for the system built in the project.
+Chapter 1: Introduction discusses the Problem statement, Scope of the Project, Limitations of the project and the document overview. Chapter 2: Literature review focuses on a comparative discussion of the existing systems and available technology, defines the terminology for the project, gives a sufficient background for the project, and gives a solid foundation for the system built in the project.
